@@ -1,9 +1,3 @@
-This is a great idea for a project README\! A good README should clearly explain *what* the project is, *why* it exists, *how* to build it, and *how* to use it.
-
-Here is a complete `README.md` structure based on your project details, using Markdown formatting common on GitHub.
-
------
-
 # 🕹️ Arduino Low-Budget Dual Joystick Controller
 
 ## Introduction
