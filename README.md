@@ -64,18 +64,13 @@ The `vgamepad` library **requires** the **ViGEmBus driver** to create virtual co
 2.  Install the driver and **reboot your computer**. **This step is mandatory.**
 
 #### C. Run the Python Script
-
-1.  **Crucial:** Before running, open `dual_joystick_bridge.py` and change the `SERIAL_PORT` variable to match your Arduino's COM port (e.g., `'COM3'`):
-
-    ```python
-    SERIAL_PORT = 'COM3'  # <<< CHANGE THIS!
-    ```
-
-2.  Run the script from your terminal:
+1.  Run the script from your terminal:
 
     ```bash
     python dual_joystick_bridge.py
     ```
+
+2. Input your serial port in the cmd dialogue, e.g. COM3
 
 ## 🎮 Usage and Testing
 
