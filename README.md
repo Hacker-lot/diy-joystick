@@ -67,7 +67,7 @@ The `vgamepad` library **requires** the **ViGEmBus driver** to create virtual co
 1.  Run the script from your terminal:
 
     ```bash
-    python dual_joystick_bridge.py
+    python bridge.py
     ```
 
 2. Input your serial port in the cmd dialogue, e.g. COM3
